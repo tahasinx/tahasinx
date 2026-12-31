@@ -1,10 +1,20 @@
 # Tahasin Islam
 
-Senior full-stack software engineer in Dhaka. I have built business software since 2016, and I like the kind that has to be right: stock, money, production.
+Senior full-stack software engineer in Dhaka. I have built business software since 2016, in PHP and Laravel, .NET, Node.js and Python. I also make browser games and small tools.
 
 [Website](https://tahasinx.github.io) | [LinkedIn](https://www.linkedin.com/in/tahasinx/) | [Email](mailto:tahasinx.islam@gmail.com)
 
-## Selected work
+| Field | Projects |
+|---|---|
+| [Node.js and Next.js](#nodejs-and-nextjs) | Karkhana ERP, Carbon Ledger, Loading Bay |
+| [.NET](#net) | Garments Floor, Asset Care, Quality Desk |
+| [Python](#python) | Sharp Eye, Paper Tray, Bearing Watch |
+| [PHP and Laravel](#php-and-laravel) | Basic PHP Framework |
+| [Games](#games) | Abandon All Hope |
+| [JavaScript tools](#javascript-tools) | Live Connect, QRShare, Framecatcher, Vanilla SPA Framework |
+| [Mobile](#mobile) | Notification History |
+
+## Node.js and Next.js
 
 <table>
 <tr>
@@ -15,59 +25,77 @@ A complete ERP for a manufacturer, from the customer order to the general ledger
 <sub>Next.js, PostgreSQL</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/tahasinx/garments-floor"><img src="images/garments-floor.webp" alt="Screenshot of Garments Floor"></a>
-<h3><a href="https://github.com/tahasinx/garments-floor">Garments Floor</a></h3>
-Cutting, sewing lines, quality and piece-rate pay on a garments floor, live from one bundle scan.<br><br>
-<sub>.NET 10, SignalR, React</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://github.com/tahasinx/carbon-ledger"><img src="images/carbon-ledger.webp" alt="Screenshot of Carbon Ledger"></a>
 <h3><a href="https://github.com/tahasinx/carbon-ledger">Carbon Ledger</a></h3>
 Energy and greenhouse gas statements in which every tonne leads back to a meter or an invoice. Follows the EU voluntary reporting standard.<br><br>
 <sub>Next.js, PostgreSQL</sub>
 </td>
+</tr>
+</table>
+
+[Loading Bay](https://github.com/tahasinx/loading-bay): warehouse picking and dispatch that works out the shortest walk through the aisles exactly.
+
+## .NET
+
+<table>
+<tr>
 <td width="50%" valign="top">
-<a href="https://github.com/tahasinx/loading-bay"><img src="images/loading-bay.webp" alt="Screenshot of Loading Bay"></a>
-<h3><a href="https://github.com/tahasinx/loading-bay">Loading Bay</a></h3>
-Warehouse picking and dispatch. Works out the shortest walk through the aisles exactly, not by a rule of thumb.<br><br>
-<sub>Next.js, PostgreSQL</sub>
+<a href="https://github.com/tahasinx/garments-floor"><img src="images/garments-floor.webp" alt="Screenshot of Garments Floor"></a>
+<h3><a href="https://github.com/tahasinx/garments-floor">Garments Floor</a></h3>
+Cutting, sewing lines, quality and piece-rate pay on a garments floor, live from one bundle scan.<br><br>
+<sub>.NET 10, SignalR, SQL Server, React</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/tahasinx/asset-care"><img src="images/asset-care.webp" alt="Screenshot of Asset Care"></a>
+<h3><a href="https://github.com/tahasinx/asset-care">Asset Care</a></h3>
+Equipment maintenance for many companies: fault reports by QR code, work orders, planned service and spare parts.<br><br>
+<sub>ASP.NET Core, PostgreSQL, React</sub>
 </td>
 </tr>
+</table>
+
+[Quality Desk](https://github.com/tahasinx/quality-desk): controlled documents, corrective actions, audits and calibration, with a record that shows tampering.
+
+## Python
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/tahasinx/sharp-eye"><img src="images/sharp-eye.webp" alt="Screenshot of Sharp Eye"></a>
 <h3><a href="https://github.com/tahasinx/sharp-eye">Sharp Eye</a></h3>
 Turns any camera into a quality inspector. Learns from ten good parts, marks the damage on a bad one, and says when it cannot tell.<br><br>
-<sub>Python, React</sub>
+<sub>Python, OpenCV, React</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/tahasinx/paper-tray"><img src="images/paper-tray.webp" alt="Screenshot of Paper Tray"></a>
 <h3><a href="https://github.com/tahasinx/paper-tray">Paper Tray</a></h3>
 Reads supplier invoices and delivery notes from a photo or PDF, shows where on the page it found each figure, and learns from corrections.<br><br>
-<sub>Python, React</sub>
+<sub>Python, FastAPI, React</sub>
 </td>
 </tr>
 </table>
 
-Each one starts with `docker compose up --build`, has a demo company to click through, works in English and Bangla, and is tested on every push. The companies in the demos are invented.
+[Bearing Watch](https://github.com/tahasinx/bearing-watch): predicts how many days a failing machine bearing has left, from its vibration.
 
-[Bearing Watch](https://github.com/tahasinx/bearing-watch) belongs to the same series and predicts how many days a failing machine bearing has left, from its vibration.
+The nine projects above start with `docker compose up --build`, have a demo company to click through, work in English and Bangla, and are tested on every push. The companies in the demos are invented.
 
-## Smaller tools
+## PHP and Laravel
+
+[Basic PHP Framework](https://github.com/tahasinx/basic-php-framework): routing, middleware, controllers and views, written from scratch to show how they work. My Laravel projects are in private repositories.
+
+## Games
+
+<a href="https://github.com/tahasinx/game_nohope"><img src="images/abandon-all-hope.webp" width="560" alt="Title screen of Abandon All Hope"></a>
+
+[Abandon All Hope](https://github.com/tahasinx/game_nohope): a top-down survival shooter in the browser, built with Three.js, for keyboard, mouse and touch.
+
+## JavaScript tools
 
 - [Live Connect](https://github.com/tahasinx/live-connect): private video calls, chat and file transfer between two browsers, with no backend
 - [QRShare](https://github.com/tahasinx/qr-share): scan a code and send files straight from one device to another
 - [Framecatcher](https://github.com/tahasinx/video-frame-extractor): take photos out of any video, without uploading it
-- [Notification History](https://github.com/tahasinx/notification-history): an Android notification inbox in React Native and Kotlin
+- [Vanilla SPA Framework](https://github.com/tahasinx/vanilla-spa-framework): Laravel-style routes, middleware and validation in plain JavaScript
 
-## What I work with
+## Mobile
 
-| | |
-|---|---|
-| Languages | TypeScript, C#, Python, PHP, SQL |
-| Backend | Next.js, ASP.NET Core, FastAPI, Laravel |
-| Frontend | React, Tailwind CSS |
-| Data | PostgreSQL, SQL Server, MySQL |
-| Delivery | Docker, GitHub Actions, Linux |
+[Notification History](https://github.com/tahasinx/notification-history): an Android notification inbox in React Native and Kotlin.
