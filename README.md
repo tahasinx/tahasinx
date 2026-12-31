@@ -1,6 +1,6 @@
 # Tahasin Islam
 
-Senior full-stack software engineer in Dhaka. I have built business software since 2016, in PHP and Laravel, .NET, Node.js and Python. I also make browser games and small tools.
+Senior Full-Stack Software Engineer with 10+ years of experience architecting and delivering scalable business applications. Proficient in PHP/Laravel, .NET, Node.js, and Python, with expertise in enterprise software, product engineering, browser-based games, and innovative developer tools.
 
 [Website](https://tahasinx.github.io) | [LinkedIn](https://www.linkedin.com/in/tahasinx/) | [Email](mailto:tahasinx.islam@gmail.com)
 
