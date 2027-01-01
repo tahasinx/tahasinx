@@ -18,7 +18,7 @@ Website: **[tahasinx.github.io](https://tahasinx.github.io)** | [All projects](h
 | [Python](#python) | Sharp Eye, Paper Tray, Bearing Watch |
 | [PHP and Laravel](#php-and-laravel) | POS ERP, ISP ERP, Doctor Serial Portal, SMS Campaigns, Drive |
 | [Games](#games) | Abandon All Hope |
-| [JavaScript tools](#javascript-tools) | Live Connect, QRShare, Framecatcher, Vanilla SPA Framework, AudioSphere, CaptureKit, WebRec, AuthMaster, AuthCraft, AuthKit |
+| [JavaScript tools](#javascript-tools) | Live Connect, QRShare, Framecatcher, Vanilla SPA Framework, AudioSphere, CaptureKit, WebRec, AuthMaster |
 | [Mobile](#mobile) | Notification History |
 
 ## Node.js and Next.js
@@ -134,8 +134,6 @@ Sold on [CodeCanyon](https://codecanyon.net/user/coders_devx/portfolio):
 - [CaptureKit](https://codecanyon.net/item/capturekit-html5-media-capture-utility/64726214): video, audio and photo capture inside a web page
 - [WebRec](https://codecanyon.net/item/webrec-html5-screen-recording-utility-for-pc/64391325): records the screen, a window or a tab from the browser, with microphone and webcam
 - [AuthMaster](https://codecanyon.net/item/authmaster-premium-authentication-ui-kit/61507065): sign-in and account screens in five themes, built with Tailwind CSS
-- [AuthCraft](https://codecanyon.net/item/authcraft-authentication-ui-kit/61921772): sign-in, two-step verification, error pages and email templates, built with Bootstrap 5
-- [AuthKit](https://codecanyon.net/item/authkit-responsive-authentication-html-template/61269827): 21 sign-in and sign-up pages in three styles, with dark mode
 
 ## Mobile
 
