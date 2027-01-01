@@ -1,3 +1,10 @@
+<a href="https://tahasinx.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+    <img alt="Tahasin Islam, Senior Full-Stack Software Engineer in Dhaka, Bangladesh. Works in PHP/Laravel, .NET, Node.js and Python." src="light_mode.svg">
+  </picture>
+</a>
+
 # Tahasin Islam
 
 Senior Full-Stack Software Engineer with 10+ years of experience architecting and delivering scalable business applications. Proficient in PHP/Laravel, .NET, Node.js, and Python, with expertise in enterprise software, product engineering, browser-based games, and innovative developer tools.
