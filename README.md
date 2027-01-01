@@ -102,14 +102,16 @@ Public: [Basic PHP Framework](https://github.com/tahasinx/basic-php-framework), 
 
 ## Live work
 
-Systems and sites I have worked on that are in use today. They carry a hidden signature: click an empty area and hold **D** for 7 seconds, or press and hold an empty area on a phone.
+Systems and sites I have worked on that are live today. Most carry a hidden signature: click an empty area and hold **D** for 7 seconds, or press and hold an empty area on a phone.
 
 | Project | What it is |
 |---|---|
 | **[eHospital](https://admin.ehospital.cloud)** (Waz IT) | Hospital management system |
 | **[Epharma](https://admin.epharma.cloud)** (Waz IT) | Pharmacy stock, sales and prescriptions |
-| **[ISP Desk](https://admin.isp-desk.com)** (Waz IT) | Management system for internet providers |
-| **[BestPOS](https://bestposbd.xyz)** | Point of sale, inventory and accounts |
+| **[ISP Desk](https://isp-desk.com)** (Waz IT) | Management system for internet providers |
+| **[EOD365](https://eod365.com)** | Employee monitoring and time tracking |
+| **[LenDen Soft](https://lendensoft.com)** | Point of sale, inventory and accounts |
+| **[Hisab-E](https://hisab-e.com)** | Sales, stock, dues and profit for shops |
 | **[GEN-Z LIFE](https://genzlife.bd)** | Online clothing shop |
 | **[Waz IT](https://waz-it.com)** | Software company website |
 
