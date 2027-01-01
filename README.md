@@ -17,7 +17,7 @@ Website: **[tahasinx.github.io](https://tahasinx.github.io)** | [All projects](h
 | [.NET](#net) | Garments Floor, Asset Care, Quality Desk |
 | [Python](#python) | Sharp Eye, Paper Tray, Bearing Watch |
 | [PHP and Laravel](#php-and-laravel) | POS ERP, ISP ERP, Doctor Serial Portal, SMS Campaigns, Drive |
-| [Games](#games) | Abandon All Hope |
+| [Games](#games) | Abandon All Hope, PuzzleGrid |
 | [JavaScript tools](#javascript-tools) | Live Connect, QRShare, Framecatcher, Vanilla SPA Framework, AudioSphere, CaptureKit, WebRec, AuthMaster |
 | [Mobile](#mobile) | Notification History |
 
@@ -117,9 +117,22 @@ Systems and sites I have worked on that are live today. Most carry a hidden sign
 
 ## Games
 
-<a href="https://github.com/tahasinx/game_nohope"><img src="images/abandon-all-hope.webp" width="560" alt="Title screen of Abandon All Hope"></a>
-
-[Abandon All Hope](https://github.com/tahasinx/game_nohope): a top-down survival shooter in the browser, built with Three.js, for keyboard, mouse and touch.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/tahasinx/game_nohope"><img src="images/abandon-all-hope.webp" alt="Title screen of Abandon All Hope"></a>
+<h3><a href="https://github.com/tahasinx/game_nohope">Abandon All Hope</a></h3>
+A top-down survival shooter in the browser, for keyboard, mouse and touch.<br><br>
+<sub>Three.js</sub>
+</td>
+<td width="50%" valign="top">
+<img src="images/puzzlegrid.webp" alt="A four by four board in PuzzleGrid">
+<h3>PuzzleGrid</h3>
+A sliding tile puzzle on three board sizes, with hints, a move counter and a challenge mode. Every shuffle can be solved. Private repository.<br><br>
+<sub>JavaScript, HTML5</sub>
+</td>
+</tr>
+</table>
 
 ## JavaScript tools
 
