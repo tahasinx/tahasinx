@@ -100,6 +100,19 @@ These are private repositories. I can walk through the code on request.
 
 Public: [Basic PHP Framework](https://github.com/tahasinx/basic-php-framework), with routing, middleware, controllers and views written from scratch to show how they work.
 
+## Live work
+
+Systems and sites I have worked on that are in use today. They carry a hidden signature: click an empty area and hold **D** for 7 seconds, or press and hold an empty area on a phone.
+
+| Project | What it is |
+|---|---|
+| **[eHospital](https://admin.ehospital.cloud)** (Waz IT) | Hospital management system |
+| **[Epharma](https://admin.epharma.cloud)** (Waz IT) | Pharmacy stock, sales and prescriptions |
+| **[ISP Desk](https://admin.isp-desk.com)** (Waz IT) | Management system for internet providers |
+| **[BestPOS](https://bestposbd.xyz)** | Point of sale, inventory and accounts |
+| **[GEN-Z LIFE](https://genzlife.bd)** | Online clothing shop |
+| **[Waz IT](https://waz-it.com)** | Software company website |
+
 ## Games
 
 <a href="https://github.com/tahasinx/game_nohope"><img src="images/abandon-all-hope.webp" width="560" alt="Title screen of Abandon All Hope"></a>
