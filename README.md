@@ -16,7 +16,7 @@ Senior Full-Stack Software Engineer with 10+ years of experience architecting an
 | [Node.js and Next.js](#nodejs-and-nextjs) | Karkhana ERP, Carbon Ledger, Loading Bay |
 | [.NET](#net) | Garments Floor, Asset Care, Quality Desk |
 | [Python](#python) | Sharp Eye, Paper Tray, Bearing Watch |
-| [PHP and Laravel](#php-and-laravel) | LenDen Soft, ISP ERP, Doctor Serial Portal, SMS Campaigns, Drive |
+| [PHP and Laravel](#php-and-laravel) | POS ERP, ISP ERP, Doctor Serial Portal, SMS Campaigns, Drive |
 | [Games](#games) | Abandon All Hope |
 | [JavaScript tools](#javascript-tools) | Live Connect, QRShare, Framecatcher, Vanilla SPA Framework |
 | [Mobile](#mobile) | Notification History |
@@ -92,7 +92,7 @@ These are private repositories. I can walk through the code on request.
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[LenDen Soft](https://lendensoft.com)** | Point of sale, inventory and accounting for shops. | Laravel 12 |
+| **[POS ERP](https://lendensoft.com)** | Point of sale, inventory and accounting for shops. | Laravel 12 |
 | **ISP ERP** | Runs an internet provider: subscribers, billing, MikroTik and OLT provisioning, a network operations console, and customer and vendor portals. | Laravel 13 |
 | **Doctor Serial Portal** | Appointments and patient serials for many doctors and clinics on one platform. | Laravel API, Next.js |
 | **SMS Campaigns** | Bulk SMS that checks the do-not-contact list again just before each message goes out. | Laravel 12, MySQL, Twilio |
